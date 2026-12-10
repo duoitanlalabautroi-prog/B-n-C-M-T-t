@@ -9,6 +9,7 @@ const rootDir = path.dirname(fileURLToPath(import.meta.url));
 
 export default defineConfig(() => {
   return {
+    base: '/B-n-C-M-T-t/',
     plugins: [
       react(),
       tailwindcss(),
